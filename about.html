@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopWave — About Us</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Your theme CSS (keeps the glassy/semi-dark look) -->
+  <link href="CSS/style.css" rel="stylesheet">
+
+  <style>
+    /* small local tweak for location chips */
+    .location-chip {
+      display:inline-block;
+      padding:.35rem .6rem;
+      border-radius:999px;
+      background: rgba(255,255,255,0.03);
+      color: #fff;
+      border:1px solid rgba(255,255,255,0.03);
+      font-size: .82rem;
+      margin-right:.45rem;
+    }
+  </style>
+</head>
+<body style="background:linear-gradient(180deg,#0b0f13,#0f1720);">
+    <header class="main-navbar">
+        <div class="container-fluid container-max d-none d-md-flex align-items-center justify-content-between">
+            <!-- Left: brand + center links -->
+            <div class="d-flex align-items-center">
+                <a href="#" class="d-flex align-items-center text-decoration-none me-3">
+                    <div class="logo-mark me-2">SW</div>
+                    <div class="d-none d-sm-block">
+                        <div class="brand-text" style="font-size:1rem;">ShopWave</div>
+                        <div style="font-size:0.66rem; color:#c49a78; margin-top:2px;">discover better</div>
+                    </div>
+                </a>
+
+                <nav class="center-nav mx-4 d-flex gap-4 align-items-center">
+                    <a class="nav-link active" href="/index.html">Home</a>
+                    <a class="nav-link" href="/product.html">Products</a>
+                    <a class="nav-link" href="/index.html">Categories</a>
+                    <a class="nav-link" href="/about.html">About</a>
+                </nav>
+            </div>
+
+            <!-- Right: search / cart / user -->
+            <div class="d-flex align-items-center gap-3">
+                <div class="d-flex align-items-center">
+                    <input id="navSearchDesktop" class="search-input" type="search" placeholder="Search products..."
+                        aria-label="Search">
+                    <button id="btnSearchDesktop" class="btn p-0 ms-2 icon-box" type="button"
+                        aria-label="Open search"><i class="fa fa-magnifying-glass"></i></button>
+                </div>
+                <div class="cart-frame position-relative me-2">
+                    <button id="btnCartDesktop" class="btn p-0 icon-box" aria-label="Cart"><i
+                            class="fa fa-shopping-cart"></i></button>
+                    <div class="cart-badge">0</div>
+                </div>
+
+                <button id="btnUserDesktop" class="btn p-0 icon-box" aria-label="User"><i
+                        class="fa fa-user"></i></button>
+            </div>
+        </div>
+
+        <!-- MOBILE: two stacked rows -->
+        <div class="container-fluid container-max d-block d-md-none">
+            <!-- upper: centered logo only -->
+            <div class="nav-upper py-2 d-flex justify-content-center">
+                <a href="#" class="text-decoration-none">
+                    <div class="logo-mark">SW</div>
+                </a>
+            </div>
+
+            <!-- lower: icons + menu -->
+            <div class="nav-lower d-flex align-items-center justify-content-between px-2 py-2">
+                <div class="d-flex align-items-center">
+                    <input id="navSearchMobile" class="search-input" type="search" placeholder="Search..."
+                        aria-label="Search">
+                    <button id="btnSearchMobile" class="btn p-0 ms-2 icon-box" type="button" aria-label="Open search"><i
+                            class="fa fa-magnifying-glass"></i></button>
+                </div>
+
+                <div class="d-flex align-items-center gap-2">
+                    <div class="cart-frame position-relative">
+                        <button id="btnCartMobile" class="btn p-0 icon-box" aria-label="Cart"><i
+                                class="fa fa-shopping-cart"></i></button>
+                        <div class="cart-badge">0</div>
+                    </div>
+
+                    <button id="btnUserMobile" class="btn p-0 icon-box" aria-label="User"><i
+                            class="fa fa-user"></i></button>
+
+                    <button class="btn icon-box" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mobileLinksCollapse" aria-controls="mobileLinksCollapse" aria-expanded="false"
+                        id="mobileMenuBtn" title="Menu">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- collapsible links (pushes content down) -->
+            <div class="collapse" id="mobileLinksCollapse">
+                <div class="mobile-links p-2">
+                    <a href="/index.html" class="me-2">Home</a>
+                    <a href="/product.html" class="me-2">Products</a>
+                    <a href="/index.html" class="me-2">Categories</a>
+                    <a href="/about.html" class="me-2">About</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+  <main class="py-5">
+
+    <!-- ABOUT HERO (image + text) -->
+    <section class="py-5">
+      <div class="container container-max">
+        <div class="row align-items-center g-4">
+          <!-- Left Image -->
+          <div class="col-lg-6">
+            <div class="p-3 rounded-4 shadow-lg"
+                 style="
+                   background: linear-gradient(180deg, rgba(15,18,22,0.90), rgba(15,18,22,0.70));
+                   border: 1px solid rgba(255,255,255,0.05);
+                   backdrop-filter: blur(10px);
+                 ">
+              <img 
+                src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200&q=80&auto=format&fit=crop"
+                class="img-fluid rounded-3"
+                alt="About ShopWave">
+            </div>
+          </div>
+
+          <!-- Right Text -->
+          <div class="col-lg-6 text-white">
+            <h2 class="fw-bold mb-3">About <span style="color:#ffd7b8;">ShopWave</span></h2>
+            <p class="text-white-50 mb-3 fs-6">
+              At ShopWave, we are driven by innovation and guided by passion.
+              Our mission is to create an online shopping experience that is fast, smooth,
+              and enjoyable — powered by modern design and thoughtful engineering.
+            </p>
+
+            <p class="text-white-50 mb-4 fs-6">
+              Since our early days, we’ve focused on quality, trust, and customer satisfaction.
+              Whether you're looking for tech gadgets, smart wearables, or home accessories —
+              we bring the best products with unmatched convenience.
+            </p>
+
+            <div class="d-flex gap-3">
+              <a href="index.html#products" class="btn btn-cta px-4 py-2">Shop Now</a>
+              <a href="#contact" class="btn btn-outline-light px-4 py-2">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE / MISSION / VISION / VALUES CARDS -->
+    <section class="py-4">
+      <div class="container container-max text-center mb-4">
+        <h2 class="fw-bold text-white">Who We Are</h2>
+        <p class="text-white-50 mt-2">
+          A team focused on delivering excellence — with transparency, quality, and innovation.
+        </p>
+      </div>
+
+      <div class="container container-max">
+        <div class="row g-4">
+          <!-- Mission -->
+          <div class="col-md-4">
+            <div class="p-4 rounded-4 h-100"
+                 style="
+                   background: linear-gradient(180deg, rgba(15,18,22,0.9), rgba(15,18,22,0.6));
+                   border: 1px solid rgba(255,255,255,0.05);
+                   backdrop-filter: blur(8px);
+                 ">
+              <i class="fa fa-bullseye fs-3 mb-3" style="color:#ffd7b8;"></i>
+              <h5 class="text-white fw-bold">Our Mission</h5>
+              <p class="text-white-50 small mt-2">
+                To provide premium products at fair prices while offering a seamless online shopping experience.
+              </p>
+            </div>
+          </div>
+
+          <!-- Vision -->
+          <div class="col-md-4">
+            <div class="p-4 rounded-4 h-100"
+                 style="
+                   background: linear-gradient(180deg, rgba(15,18,22,0.9), rgba(15,18,22,0.6));
+                   border: 1px solid rgba(255,255,255,0.05);
+                   backdrop-filter: blur(8px);
+                 ">
+              <i class="fa fa-lightbulb fs-3 mb-3" style="color:#ffd7b8;"></i>
+              <h5 class="text-white fw-bold">Our Vision</h5>
+              <p class="text-white-50 small mt-2">
+                Becoming a trusted global brand known for innovation, design, and customer-first service.
+              </p>
+            </div>
+          </div>
+
+          <!-- Values -->
+          <div class="col-md-4">
+            <div class="p-4 rounded-4 h-100"
+                 style="
+                   background: linear-gradient(180deg, rgba(15,18,22,0.9), rgba(15,18,22,0.6));
+                   border: 1px solid rgba(255,255,255,0.05);
+                   backdrop-filter: blur(8px);
+                 ">
+              <i class="fa fa-heart fs-3 mb-3" style="color:#ffd7b8;"></i>
+              <h5 class="text-white fw-bold">Our Values</h5>
+              <p class="text-white-50 small mt-2">
+                Honesty, transparency, customer satisfaction, and continuous improvement in everything we do.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM CARDS -->
+    <section class="py-5">
+      <div class="container container-max">
+        <div class="text-center mb-4">
+          <h3 class="fw-bold text-white">Meet the Team</h3>
+          <p class="text-white-50 small">A small team building delightful shopping experiences.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Member 1 -->
+          <div class="col-6 col-md-3">
+            <div class="p-3 rounded-4 h-100 d-flex flex-column align-items-center text-center" style="background: linear-gradient(180deg, rgba(15,18,22,0.9), rgba(15,18,22,0.7)); border:1px solid rgba(255,255,255,0.03);">
+              <img src="https://images.unsplash.com/photo-1544795349-0b8f9f4c5b0b?q=80&w=500&auto=format&fit=crop" class="rounded-circle mb-3" style="width:92px;height:92px;object-fit:cover;" alt="Member">
+              <h6 class="text-white fw-bold mb-0">Aashish Sharma</h6>
+              <small class="text-white-50">Founder & CEO</small>
+              <p class="small text-white-50 mt-2">Leads product vision and strategy. Loves sleek UI and fast UX.</p>
+              <div class="d-flex gap-2">
+                <a href="#" class="text-white-50"><i class="fab fa-linkedin fa-lg"></i></a>
+                <a href="#" class="text-white-50"><i class="fab fa-twitter fa-lg"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="col-6 col-md-3">
+            <div class="p-3 rounded-4 h-100 d-flex flex-column align-items-center text-center" style="background: linear-gradient(180deg, rgba(15,18,22,0.9), rgba(15,18,22,0.7)); border:1px solid rgba(255,255,255,0.03);">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=500&auto=format&fit=crop" class="rounded-circle mb-3" style="width:92px;height:92px;object-fit:cover;" alt="Member">
+              <h6 class="text-white fw-bold mb-0">Priya Verma</h6>
+              <small class="text-white-50">Head of Design</small>
+              <p class="small text-white-50 mt-2">Designs intuitive interfaces and pixel-perfect components.</p>
+              <div class="d-flex gap-2">
+                <a href="#" class="text-white-50"><i class="fab fa-dribbble fa-lg"></i></a>
+                <a href="#" class="text-white-50"><i class="fab fa-behance fa-lg"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="col-6 col-md-3">
+            <div class="p-3 rounded-4 h-100 d-flex flex-column align-items-center text-center" style="background: linear-gradient(180deg, rgba(15,18,22,0.9), rgba(15,18,22,0.7)); border:1px solid rgba(255,255,255,0.03);">
+              <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=500&auto=format&fit=crop" class="rounded-circle mb-3" style="width:92px;height:92px;object-fit:cover;" alt="Member">
+              <h6 class="text-white fw-bold mb-0">Rohan Gupta</h6>
+              <small class="text-white-50">Engineering Lead</small>
+              <p class="small text-white-50 mt-2">Builds scalable frontends and developer-friendly systems.</p>
+              <div class="d-flex gap-2">
+                <a href="#" class="text-white-50"><i class="fab fa-github fa-lg"></i></a>
+                <a href="#" class="text-white-50"><i class="fab fa-linkedin fa-lg"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member 4 -->
+          <div class="col-6 col-md-3">
+            <div class="p-3 rounded-4 h-100 d-flex flex-column align-items-center text-center" style="background: linear-gradient(180deg, rgba(15,18,22,0.9), rgba(15,18,22,0.7)); border:1px solid rgba(255,255,255,0.03);">
+              <img src="https://images.unsplash.com/photo-1546456073-6712f79251bb?q=80&w=500&auto=format&fit=crop" class="rounded-circle mb-3" style="width:92px;height:92px;object-fit:cover;" alt="Member">
+              <h6 class="text-white fw-bold mb-0">Simran Kaur</h6>
+              <small class="text-white-50">Customer Success</small>
+              <p class="small text-white-50 mt-2">Keeps customers delighted with fast responses and care.</p>
+              <div class="d-flex gap-2">
+                <a href="#" class="text-white-50"><i class="fab fa-instagram fa-lg"></i></a>
+                <a href="#" class="text-white-50"><i class="fab fa-twitter fa-lg"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE LOCATIONS + MAP -->
+    <section class="py-5">
+      <div class="container container-max">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <h3 class="fw-bold text-white">Where we operate</h3>
+            <p class="text-white-50">We deliver across multiple cities — here are our main service hubs and offices.</p>
+
+            <ul class="list-unstyled text-white-50 small mt-3">
+              <li><strong class="text-white">New Delhi</strong> — Fulfillment & Customer Support</li>
+              <li><strong class="text-white">Mumbai</strong> — Warehouse & Logistics</li>
+              <li><strong class="text-white">Bengaluru</strong> — R&D & Engineering</li>
+              <li><strong class="text-white">Jaipur</strong> — Regional Center</li>
+            </ul>
+
+            <div class="mt-3">
+              <span class="location-chip">New Delhi</span>
+              <span class="location-chip">Mumbai</span>
+              <span class="location-chip">Bengaluru</span>
+              <span class="location-chip">Jaipur</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden" style="border:1px solid rgba(255,255,255,0.04);">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14057.123456789!2d77.209021!3d28.613939!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd...!2sNew%20Delhi!5e0!3m2!1sen!2sin!4v0000000000000"
+                style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="mt-5 pt-5 pb-3" style="
+  background: linear-gradient(180deg, rgba(10,12,15,0.85), rgba(12,14,16,0.92));
+  border-top: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+">
+            <div class="container container-max">
+
+                <div class="row g-4">
+
+                    <!-- BRAND -->
+                    <div class="col-12 col-md-4">
+                        <div class="d-flex align-items-center mb-2">
+                            <div class="logo-mark me-2">SW</div>
+                            <h5 class="fw-bold text-white mb-0">ShopWave</h5>
+                        </div>
+                        <p class="text-white-50 small mb-0">
+                            Your trusted store for quality gadgets, lifestyle accessories, and premium home products.
+                        </p>
+                    </div>
+
+                    <!-- QUICK LINKS -->
+                    <div class="col-6 col-md-2">
+                        <h6 class="fw-bold text-white mb-3">Quick Links</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#home" class="text-white-50 text-decoration-none">Home</a></li>
+                            <li><a href="#products" class="text-white-50 text-decoration-none">Products</a></li>
+                            <li><a href="#categories" class="text-white-50 text-decoration-none">Categories</a></li>
+                            <li><a href="#top-sellers" class="text-white-50 text-decoration-none">Top Sellers</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- SUPPORT -->
+                    <div class="col-6 col-md-3">
+                        <h6 class="fw-bold text-white mb-3">Customer Service</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#contact" class="text-white-50 text-decoration-none">Contact Us</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Return Policy</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Shipping Info</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- SOCIAL -->
+                    <div class="col-12 col-md-3">
+                        <h6 class="fw-bold text-white mb-3">Follow Us</h6>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-white-50 fs-5"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="text-white-50 fs-5"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-white-50 fs-5"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-white-50 fs-5"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <hr class="mt-4 mb-3" style="border-color: rgba(255,255,255,0.08);">
+
+                <!-- COPYRIGHT -->
+                <div class="text-center text-white-50 small">
+                    © 2025 ShopWave — All Rights Reserved.
+                </div>
+
+            </div>
+        </footer>
+
+  <!-- Bootstrap JS (optional for some UI) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

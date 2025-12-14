@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopWave — Products</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Theme CSS -->
+  <link href="CSS/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER (kept from your version) -->
+  <header class="main-navbar">
+    <div class="container-fluid container-max d-none d-md-flex align-items-center justify-content-between">
+      <!-- Left: brand + center links -->
+      <div class="d-flex align-items-center">
+        <a href="index.html" class="d-flex align-items-center text-decoration-none me-3">
+          <div class="logo-mark me-2">SW</div>
+          <div class="d-none d-sm-block">
+            <div class="brand-text" style="font-size:1rem;">ShopWave</div>
+            <div style="font-size:0.66rem; color:#c49a78; margin-top:2px;">discover better</div>
+          </div>
+        </a>
+
+        <nav class="center-nav mx-4 d-flex gap-4 align-items-center">
+          <a class="nav-link" href="/index.html">Home</a>
+          <a class="nav-link active" href="product.html">Products</a>
+          <a class="nav-link" href="index.html">Categories</a>
+          <a class="nav-link" href="/about.html">About</a>
+        </nav>
+      </div>
+
+      <!-- Right: search / cart / user -->
+      <div class="d-flex align-items-center gap-3">
+        <div class="d-flex align-items-center">
+          <input id="navSearchDesktop" class="search-input" type="search" placeholder="Search products..." aria-label="Search">
+          <button id="btnSearchDesktop" class="btn p-0 ms-2 icon-box" type="button" aria-label="Open search"><i class="fa fa-magnifying-glass"></i></button>
+        </div>
+
+        <div class="cart-frame position-relative me-2">
+          <button id="btnCartDesktop" class="btn p-0 icon-box" aria-label="Cart"><i class="fa fa-shopping-cart"></i></button>
+          <div class="cart-badge">0</div>
+        </div>
+
+        <button id="btnUserDesktop" class="btn p-0 icon-box" aria-label="User"><i class="fa fa-user"></i></button>
+      </div>
+    </div>
+
+    <!-- MOBILE: two stacked rows -->
+    <div class="container-fluid container-max d-block d-md-none">
+      <!-- upper: centered logo only -->
+      <div class="nav-upper py-2 d-flex justify-content-center">
+        <a href="index.html" class="text-decoration-none">
+          <div class="logo-mark">SW</div>
+        </a>
+      </div>
+
+      <!-- lower: icons + menu -->
+      <div class="nav-lower d-flex align-items-center justify-content-between px-2 py-2">
+        <div class="d-flex align-items-center">
+          <input id="navSearchMobile" class="search-input" type="search" placeholder="Search..." aria-label="Search">
+          <button id="btnSearchMobile" class="btn p-0 ms-2 icon-box" type="button" aria-label="Open search"><i class="fa fa-magnifying-glass"></i></button>
+        </div>
+
+        <div class="d-flex align-items-center gap-2">
+          <div class="cart-frame position-relative">
+            <button id="btnCartMobile" class="btn p-0 icon-box" aria-label="Cart"><i class="fa fa-shopping-cart"></i></button>
+            <div class="cart-badge">0</div>
+          </div>
+
+          <button id="btnUserMobile" class="btn p-0 icon-box" aria-label="User"><i class="fa fa-user"></i></button>
+
+          <button class="btn icon-box" type="button" data-bs-toggle="collapse" data-bs-target="#mobileLinksCollapse" aria-controls="mobileLinksCollapse" aria-expanded="false" id="mobileMenuBtn" title="Menu">
+            <i class="fa fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- collapsible links (pushes content down) -->
+      <div class="collapse" id="mobileLinksCollapse">
+        <div class="mobile-links p-2">
+          <a href="/index.html" class="me-2">Home</a>
+          <a href="/product.html" class="me-2">Products</a>
+          <a href="/index.html" class="me-2">Categories</a>
+          <a href="/about.html" class="me-2">About</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+  <main class="py-2">
+    <!-- HERO / PAGE HEADING -->
+    <section class="bg-transparent py-4">
+      <div class="container container-max d-flex align-items-center justify-content-between">
+        <div>
+          <h2 class="fw-bold text-white mb-0">Products</h2>
+          <div class="small text-white-50">Browse by category and find the perfect product</div>
+        </div>
+        <div>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0" style="background:transparent;">
+              <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+              <li class="breadcrumb-item active text-white" aria-current="page">Products</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY PILLS + CONTROLS (UI only) -->
+    <section class="py-3 mb-4" style="border-color: rgba(255,255,255,0.03);">
+      <div class="container container-max d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <!-- static category pills (kept for visual; JS can replace) -->
+        <div class="d-flex gap-2 flex-wrap" aria-label="Categories" id="categoryPills">
+          <button class="btn btn-sm btn-cta">All</button>
+          <button class="btn btn-sm btn-outline-light">Audio <span class="badge bg-transparent text-white-50 ms-1">12</span></button>
+          <button class="btn btn-sm btn-outline-light">Wearables <span class="badge bg-transparent text-white-50 ms-1">9</span></button>
+          <button class="btn btn-sm btn-outline-light">Accessories <span class="badge bg-transparent text-white-50 ms-1">18</span></button>
+          <button class="btn btn-sm btn-outline-light">Home <span class="badge bg-transparent text-white-50 ms-1">6</span></button>
+          <button class="btn btn-sm btn-outline-light">Gaming <span class="badge bg-transparent text-white-50 ms-1">5</span></button>
+        </div>
+
+        <!-- static search & sort (UI only) -->
+        <div class="d-flex align-items-center gap-2">
+          <input id="pageSearch" class="form-control form-control-sm search-input" placeholder="Search products" style="width:220px;">
+          <select id="sortSelect" class="form-select form-select-sm" style="width:160px;">
+            <option value="default">Sort: Default</option>
+            <option value="price-asc">Price: Low → High</option>
+            <option value="price-desc">Price: High → Low</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS GRID (dynamic-ready: JS will populate #productsGrid) -->
+    <div class="container container-max">
+      <div class="row g-3" id="productsGrid">
+        <!-- JS will render cards here (removed static cards to avoid duplication) -->
+      </div>
+
+      <!-- Load more (JS will toggle visibility) -->
+      <div class="text-center mt-4">
+        <button id="productLoadMore" class="btn btn-outline-light">Load more</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER (kept from your version) -->
+  <footer class="mt-5 pt-5 pb-3" style="
+    background: linear-gradient(180deg, rgba(10,12,15,0.85), rgba(12,14,16,0.92));
+    border-top: 1px solid rgba(255,255,255,0.06);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  ">
+    <div class="container container-max">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="d-flex align-items-center mb-2">
+            <div class="logo-mark me-2">SW</div>
+            <h5 class="fw-bold text-white mb-0">ShopWave</h5>
+          </div>
+          <p class="text-white-50 small mb-0">
+            Your trusted store for quality gadgets, lifestyle accessories, and premium home products.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <h6 class="fw-bold text-white mb-3">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="index.html#home" class="text-white-50 text-decoration-none">Home</a></li>
+            <li><a href="index.html#products" class="text-white-50 text-decoration-none">Products</a></li>
+            <li><a href="index.html#categories" class="text-white-50 text-decoration-none">Categories</a></li>
+            <li><a href="#top-sellers" class="text-white-50 text-decoration-none">Top Sellers</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h6 class="fw-bold text-white mb-3">Customer Service</h6>
+          <ul class="list-unstyled">
+            <li><a href="#contact" class="text-white-50 text-decoration-none">Contact Us</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none">Return Policy</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none">Shipping Info</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-3">
+          <h6 class="fw-bold text-white mb-3">Follow Us</h6>
+          <div class="d-flex gap-3">
+            <a href="#" class="text-white-50 fs-5"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="mt-4 mb-3" style="border-color: rgba(255,255,255,0.08);">
+
+      <div class="text-center text-white-50 small">
+        © 2025 ShopWave — All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- App JS (renders grid + quick detail panel) -->
+  <script src="JS/app.js"></script>
+</body>
+</html>

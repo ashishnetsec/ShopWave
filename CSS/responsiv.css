@@ -1,0 +1,132 @@
+/* responsive: 2-row collapse behavior */
+@media (min-width: 768px) {
+
+    /* md+ single-row layout */
+    .nav-upper,
+    .nav-lower,
+    .mobile-collapse-row {
+        display: none;
+    }
+
+    .main-desktop {
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 18px;
+    }
+}
+
+@media (max-width: 767.98px) {
+
+    /* small screens: desktop layout hidden */
+    .main-desktop {
+        display: none !important;
+    }
+
+    .nav-upper,
+    .nav-lower,
+    .mobile-collapse-row {
+        display: block;
+    }
+
+    .nav-upper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-lower {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+    }
+}
+
+/* responsive adjustments */
+@media (max-width: 991.98px) {
+    #hero .carousel-item {
+        height: 52vh;
+    }
+
+    .hero-caption {
+        left: 5%;
+        bottom: 10%;
+        max-width: 70%;
+    }
+
+    .custom-indicators {
+        right: 3%;
+        bottom: 6%;
+    }
+}
+
+@media (max-width: 575.98px) {
+    #hero .carousel-item {
+        height: 48vh;
+    }
+
+    .hero-caption {
+        left: 5%;
+        bottom: 8%;
+        max-width: 90%;
+    }
+
+    .hero-caption h1 {
+        font-size: 1.25rem;
+    }
+
+    .btn-cta {
+        padding: 0.45rem 0.85rem;
+        font-size: 0.92rem;
+    }
+
+    .custom-indicators {
+        display: none;
+    }
+
+    /* keep mobile UI clean */
+}
+
+/* small UX nicety: reduce motion for prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+    #hero .carousel-item img {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+/* reduce motion respect */
+@media (prefers-reduced-motion: reduce) {
+
+    #heroCarousel .carousel-item,
+    #heroCarousel .carousel-item img,
+    .hero-caption .caption-line,
+    .hero-ctas .btn,
+    .custom-indicators button {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+/* slightly smaller card on narrow screens */
+@media (max-width: 991.98px) {
+    .hero-caption {
+        left: 5%;
+        bottom: 9%;
+        max-width: 70%;
+        padding: 20px 22px;
+        border-radius: 16px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-caption {
+        left: 5%;
+        bottom: 6%;
+        max-width: 88%;
+        padding: 14px 16px;
+        border-radius: 12px;
+    }
+}

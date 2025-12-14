@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headset",
+    "category": "Audio",
+    "images": [
+      "https://images.unsplash.com/photo-1510557880182-3d4d3c9685f3?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 129,
+    "oldPrice": 159,
+    "shortDescription": "High fidelity wireless headset with deep bass.",
+    "description": "This premium wireless headset features active noise cancellation, 30-hour battery life, soft comfort cushions, and fast-charging support. Perfect for music lovers, gamers, and work meetings.",
+    "specs": {
+      "Battery Life": "30 hours",
+      "Noise Cancellation": "Active NC",
+      "Connectivity": "Bluetooth 5.2",
+      "Weight": "250g",
+      "Warranty": "1 Year"
+    },
+    "rating": 4.6,
+    "reviews": 128,
+    "stock": 12
+  },
+
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch",
+    "category": "Wearables",
+    "images": [
+      "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 89,
+    "oldPrice": 129,
+    "shortDescription": "Track fitness, heart rate, sleep and more.",
+    "description": "A lightweight smartwatch equipped with HR tracker, SpO2 monitoring, GPS navigation, and 5ATM waterproof rating. Compatible with Android & iOS.",
+    "specs": {
+      "Display": "1.4” AMOLED",
+      "Water Resistant": "5ATM",
+      "Battery": "10 days",
+      "Sensors": "HR, SPO2, GPS"
+    },
+    "rating": 4.3,
+    "reviews": 92,
+    "stock": 30
+  },
+
+  {
+    "id": 3,
+    "name": "Gaming Mouse RGB",
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1587202372775-a5fc29c07fcb?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 49,
+    "oldPrice": 69,
+    "shortDescription": "Ergonomic gaming mouse with RGB lighting.",
+    "description": "Features 7 programmable buttons, adjustable DPI up to 12,000, and 16.8M RGB lighting modes for the perfect gaming setup.",
+    "specs": {
+      "DPI": "12,000",
+      "Buttons": "7 programmable",
+      "Cable": "1.8m braided",
+      "Weight": "120g"
+    },
+    "rating": 4.4,
+    "reviews": 210,
+    "stock": 18
+  },
+
+  {
+    "id": 4,
+    "name": "Bluetooth Speaker",
+    "category": "Audio",
+    "images": [
+      "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 59,
+    "oldPrice": 79,
+    "shortDescription": "Portable speaker with rich bass and long battery life.",
+    "description": "Water-resistant Bluetooth speaker offering 12 hours playback, dual passive radiators, and powerful bass output.",
+    "specs": {
+      "Battery": "12 hours",
+      "Waterproof": "IPX5",
+      "Connectivity": "Bluetooth 5.0"
+    },
+    "rating": 4.5,
+    "reviews": 154,
+    "stock": 25
+  },
+
+  {
+    "id": 5,
+    "name": "4K Ultra HD Monitor",
+    "category": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1587202372775-989cbbf9076e?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 329,
+    "oldPrice": 399,
+    "shortDescription": "Crystal-clear 4K display for work and gaming.",
+    "description": "27-inch IPS panel with HDR10, 75Hz refresh rate, anti-glare coating, and 99% sRGB color space.",
+    "specs": {
+      "Resolution": "3840x2160",
+      "Panel": "IPS",
+      "Refresh Rate": "75Hz",
+      "Inputs": "HDMI, DP"
+    },
+    "rating": 4.7,
+    "reviews": 88,
+    "stock": 10
+  },
+
+  {
+    "id": 6,
+    "name": "Mechanical Keyboard",
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 89,
+    "oldPrice": 119,
+    "shortDescription": "RGB mechanical keyboard for fast typing.",
+    "description": "Features hot-swappable switches, full RGB lighting, aluminium frame, and anti-ghosting support.",
+    "specs": {
+      "Switch Type": "Red Linear",
+      "Keys": "104",
+      "Lighting": "RGB",
+      "Connection": "USB-C"
+    },
+    "rating": 4.6,
+    "reviews": 142,
+    "stock": 22
+  },
+
+  {
+    "id": 7,
+    "name": "Laptop Sleeve",
+    "category": "Bags",
+    "images": [
+      "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 19,
+    "oldPrice": 29,
+    "shortDescription": "Soft padded sleeve for laptops.",
+    "description": "Shock-proof, water-resistant sleeve suitable for 13–15 inch laptops. Includes inner velvet lining.",
+    "specs": {
+      "Material": "Neoprene",
+      "Size": "15 inch",
+      "Water Resistant": "Yes"
+    },
+    "rating": 4.2,
+    "reviews": 67,
+    "stock": 40
+  },
+
+  {
+    "id": 8,
+    "name": "Noise Cancelling Earbuds",
+    "category": "Audio",
+    "images": [
+      "https://images.unsplash.com/photo-1589983846997-7a0c2a1b52c1?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 99,
+    "oldPrice": 149,
+    "shortDescription": "Premium earbuds with ANC.",
+    "description": "Deep bass, 24-hour battery life with case, ENC mic for calls, and transparency mode.",
+    "specs": {
+      "Battery": "24 hours",
+      "ANC": "Yes",
+      "Drivers": "10mm"
+    },
+    "rating": 4.5,
+    "reviews": 190,
+    "stock": 14
+  },
+
+  {
+    "id": 9,
+    "name": "DSLR Camera",
+    "category": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1519183071298-a2962be96af5?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 649,
+    "oldPrice": 799,
+    "shortDescription": "Professional grade DSLR camera.",
+    "description": "24.2MP sensor, 4K recording, fast autofocus, dual-lens compatibility.",
+    "specs": {
+      "Resolution": "24.2 MP",
+      "Video": "4K",
+      "Lens Mount": "EF"
+    },
+    "rating": 4.8,
+    "reviews": 102,
+    "stock": 8
+  },
+
+  {
+    "id": 10,
+    "name": "Smartphone G20",
+    "category": "Mobiles",
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 499,
+    "oldPrice": 599,
+    "shortDescription": "Mid-range smartphone with premium features.",
+    "description": "6.5-inch AMOLED, 5000mAh battery, 64MP triple camera, and fast charging.",
+    "specs": {
+      "Display": "6.5 AMOLED",
+      "Battery": "5000mAh",
+      "Camera": "64MP"
+    },
+    "rating": 4.4,
+    "reviews": 165,
+    "stock": 20
+  },
+
+  {
+    "id": 11,
+    "name": "Smart Home Lamp",
+    "category": "Home",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 39,
+    "oldPrice": 59,
+    "shortDescription": "Voice-controlled smart lamp.",
+    "description": "Supports Alexa, Google Home, RGB colors, and brightness control.",
+    "specs": {
+      "Connectivity": "WiFi",
+      "Lighting": "RGB",
+      "Power": "12W"
+    },
+    "rating": 4.3,
+    "reviews": 75,
+    "stock": 30
+  },
+
+  {
+    "id": 12,
+    "name": "Tablet Pro 11",
+    "category": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 699,
+    "oldPrice": 799,
+    "shortDescription": "Lightweight tablet with powerful processor.",
+    "description": "11-inch Liquid Retina display, stylus support, and stereo speakers.",
+    "specs": {
+      "Display": "11-inch",
+      "Storage": "128GB",
+      "Battery": "10 hours"
+    },
+    "rating": 4.7,
+    "reviews": 120,
+    "stock": 12
+  },
+
+  {
+    "id": 13,
+    "name": "Wireless Charging Pad",
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1585432959449-b1c079a4d994?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 25,
+    "oldPrice": 39,
+    "shortDescription": "Fast wireless charging pad.",
+    "description": "Supports 10W/15W wireless charging for all Qi-enabled devices.",
+    "specs": {
+      "Power Output": "15W",
+      "Material": "ABS + Aluminium"
+    },
+    "rating": 4.1,
+    "reviews": 52,
+    "stock": 35
+  },
+
+  {
+    "id": 14,
+    "name": "Gaming Chair",
+    "category": "Furniture",
+    "images": [
+      "https://images.unsplash.com/photo-1616628182504-2e96bbfbc375?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 199,
+    "oldPrice": 249,
+    "shortDescription": "Comfortable ergonomic gaming chair.",
+    "description": "Adjustable height, lumbar support, 150° recline, and breathable mesh.",
+    "specs": {
+      "Material": "PU Leather",
+      "Recline": "150 degrees",
+      "Weight Limit": "120kg"
+    },
+    "rating": 4.6,
+    "reviews": 89,
+    "stock": 15
+  },
+
+  {
+    "id": 15,
+    "name": "Drone X5",
+    "category": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1508614589041-895b88991e3e?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 299,
+    "oldPrice": 349,
+    "shortDescription": "4K camera drone with GPS.",
+    "description": "Stabilized camera, 30-minute flight time, auto-return, and obstacle detection.",
+    "specs": {
+      "Camera": "4K",
+      "Flight Time": "30 min",
+      "Range": "1km"
+    },
+    "rating": 4.5,
+    "reviews": 110,
+    "stock": 11
+  },
+
+  {
+    "id": 16,
+    "name": "Portable Projector",
+    "category": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1598554747430-70b7973a96be?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 179,
+    "oldPrice": 229,
+    "shortDescription": "Mini portable projector for movies.",
+    "description": "1080p support, 200-inch projection, built-in speakers, and HDMI support.",
+    "specs": {
+      "Resolution": "1080p",
+      "Brightness": "500 lumens"
+    },
+    "rating": 4.2,
+    "reviews": 60,
+    "stock": 18
+  },
+
+  {
+    "id": 17,
+    "name": "Electric Kettle",
+    "category": "Home",
+    "images": [
+      "https://images.unsplash.com/photo-1601050690597-df6e4c78db8c?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 29,
+    "oldPrice": 49,
+    "shortDescription": "Fast boiling electric kettle.",
+    "description": "1.7L capacity, auto shut-off, stainless steel body.",
+    "specs": {
+      "Capacity": "1.7L",
+      "Power": "1500W"
+    },
+    "rating": 4.3,
+    "reviews": 44,
+    "stock": 50
+  },
+
+  {
+    "id": 18,
+    "name": "Air Purifier",
+    "category": "Home",
+    "images": [
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 149,
+    "oldPrice": 199,
+    "shortDescription": "HEPA air purifier for clean air.",
+    "description": "Removes PM2.5, allergens, smoke and dust with a multi-stage filter.",
+    "specs": {
+      "Filter": "HEPA H13",
+      "Coverage": "350 sq ft"
+    },
+    "rating": 4.5,
+    "reviews": 78,
+    "stock": 20
+  },
+
+  {
+    "id": 19,
+    "name": "Smart Thermostat",
+    "category": "Home",
+    "images": [
+      "https://images.unsplash.com/photo-1581092808367-7c2cc6a7ef37?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 129,
+    "oldPrice": 159,
+    "shortDescription": "Smart thermostat with app control.",
+    "description": "Auto temperature scheduling, energy saving, and remote mobile control.",
+    "specs": {
+      "Connectivity": "WiFi",
+      "Power": "24V"
+    },
+    "rating": 4.4,
+    "reviews": 66,
+    "stock": 17
+  },
+
+  {
+    "id": 20,
+    "name": "Action Camera",
+    "category": "Electronics",
+    "images": [
+      "https://images.unsplash.com/photo-1508898578281-774ac4893c0c?q=80&w=800&auto=format&fit=crop"
+    ],
+    "price": 199,
+    "oldPrice": 249,
+    "shortDescription": "Compact 4K action camera.",
+    "description": "Waterproof, stabilized 4K video recording, wide-angle lens, and 120fps slow motion.",
+    "specs": {
+      "Resolution": "4K",
+      "Waterproof": "10m"
+    },
+    "rating": 4.6,
+    "reviews": 140,
+    "stock": 19
+  }
+]
